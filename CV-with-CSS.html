@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sereen - CV</title>
+    <style>
+        /*TODO 1: and TODO 6:*/
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827;
+            color: #ffffff;
+            line-height: 1.6;
+
+            max-width: 850px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        }
+        /*TODO 2:*/
+        .cv-header{
+            background: linear-gradient(135deg, #1a1a2e, #16213e) ;
+            text-align: center;
+            padding: 20px;
+            border-radius: 12px;
+        }
+        /*TODO 3:*/
+        .skills li{
+            list-style: none;
+            display: inline-block;
+            background: #38bdf8 ;
+            color: #0f172a;
+            padding: 6px 14px;
+            border-radius: 16px;
+            margin: 4px;
+        }
+        /*TODO 4:*/
+        table {
+            width:100%;
+            border-collapse:collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #334155;
+            padding: 8px 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #1e293b;
+            color: #38bdf8;
+        }
+        tr:nth-child(even) {
+            background-color: rgba(56, 189, 248, 0.12);
+
+        }
+        /*TODO 5:*/
+        a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+        a:hover {
+            color: #7dd3fc;
+            text-decoration: underline;
+        }
+        /*TODO 7:*/
+        img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #38bdf8;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+        /*additional*/
+        .experience li {
+            list-style: none;
+            display: inline-block;
+            background: #38bdf8;
+            color: #0f172a;
+            padding: 6px 14px;
+            border-radius: 16px;
+            margin: 4px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="cv-header">
+        <h1>Sereen Yousef Alloah</h1>
+        <h2>Engineering Intelligent Systems and Computers</h2>
+        <p>I am a third-year student majoring in Intelligent Systems and Computer Engineering at Al-Aqsa University.
+            I am interested in web development and learning how to build clean and responsive websites using HTML and
+            CSS.</p>
+    </div>
+    <hr>
+    <h3> Profile Picture</h3>
+    <figure>
+        <img src="https://ui-avatars.com/api/?name=Sereen+Alloah&background=38bdf8&color=0f172a&size=200&bold=true" alt="Sereen Yousef Alloah Photo" width="200">
+        <figcaption>Sereen Yousef - Profile Photo</figcaption>
+    </figure>
+
+    <hr>
+    <h2>Skills</h2>
+    <ul class="skills">
+        <li>Java Language</li>
+        <li>Python Language</li>
+        <li>HTML and CSS</li>
+        <li>AI and Data Science</li>
+    </ul>
+
+    <hr>
+    <h2>Education</h2>
+    <table >
+        <thead>
+            <tr>
+                <th>Year</th>
+                <th>University</th>
+                <th>Degree</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>2023 - Present</td>
+                <td>Al-Aqsa University</td>
+                <td>Bachelor of in Intelligent Systems and Computer Engineering</td>
+            </tr>
+            <tr>
+                <td>2022 - 2023</td>
+                <td>High School</td>
+                <td>Secondary School Certification</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+    <h2>Experience</h2>
+    <ol class="experience">
+        <li>Learning Web Development</li>
+        <li>Writing Java and Python Code</li>
+        <li>Studying AI and Data Science</li>
+    </ol>
+
+    <hr>
+    <h2>Contact</h2>
+    <ul>
+        <li><a href="mailto:sereenyousefalloah@gmail.com">Email Me</a></li>
+        <li><a href="tel:0590000000">Call Me</a></li>
+        <li><a href="https://github.com" target="_blank">GitHub</a></li>
+    </ul>
+
+</body>
+
+</html>
